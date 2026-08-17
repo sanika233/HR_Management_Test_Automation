@@ -1,0 +1,214 @@
+16-08-2026 17:45:54|INFO|test_claim.py:14|=====TEST CASE 10 started======
+16-08-2026 17:45:54|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:45:54|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:45:54|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:45:55|INFO|DashBoardPage.py:88|*click Claim
+16-08-2026 17:45:57|INFO|AssignClaimPage.py:29|*click assign claim
+16-08-2026 17:45:58|INFO|AssignClaimPage.py:33|*Enter employee name
+16-08-2026 17:45:59|INFO|AssignClaimPage.py:38|*Enter event value
+16-08-2026 17:46:00|INFO|AssignClaimPage.py:43|*Enter the currency
+16-08-2026 17:46:00|INFO|AssignClaimPage.py:48|*Click create
+16-08-2026 17:46:00|INFO|AssignClaimPage.py:57|*getting the reference ID
+16-08-2026 17:46:04|INFO|EmployeClaimPage.py:28|*clicking employee Claim
+16-08-2026 17:46:04|INFO|EmployeClaimPage.py:32|*Entering Empolyee Name
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:37|*Entering Refrence ID
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:41|*Enter Eventtype name
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:46|*Entering the status
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:51|*clicking search button
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:55|*verifying userclaim in List
+16-08-2026 17:46:06|INFO|EmployeClaimPage.py:60|*User is displayed in Claim list
+16-08-2026 17:46:07|INFO|EmployeClaimPage.py:67|Expected Ref ID: 202608160000010
+16-08-2026 17:46:07|INFO|EmployeClaimPage.py:68|Actual Ref ID: 202608160000010
+16-08-2026 17:46:07|INFO|EmployeClaimPage.py:67|Expected Ref ID: 202608160000010
+16-08-2026 17:46:07|INFO|EmployeClaimPage.py:68|Actual Ref ID: 202608160000010
+16-08-2026 17:46:07|INFO|test_claim.py:24|==========TC 10 TEST PASSED===============
+16-08-2026 17:46:07|INFO|test_claim.py:25|==========TEST ENDED===============
+16-08-2026 17:46:13|INFO|test_dashboard.py:13|=====TEST CASE 04 started======
+16-08-2026 17:46:13|INFO|test_dashboard.py:14|******** Opening the URL *******************
+16-08-2026 17:46:13|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:46:13|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:46:13|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:46:14|INFO|DashBoardPage.py:40|*Clicking Menu Arrow
+16-08-2026 17:46:15|INFO|test_dashboard.py:19|Validate the presence of Dashboard Menu
+16-08-2026 17:46:15|INFO|DashBoardPage.py:26|*verifying menubar as displayed
+16-08-2026 17:46:15|INFO|DashBoardPage.py:29|*menubar is displayed
+16-08-2026 17:46:15|INFO|test_dashboard.py:21|Validate the enabled status of Dashboard Menu Items
+16-08-2026 17:46:15|INFO|DashBoardPage.py:33|*verifying menubar is enable
+16-08-2026 17:46:15|INFO|DashBoardPage.py:36|*menubar is enabled
+16-08-2026 17:46:15|INFO|test_dashboard.py:23|==========TC 04 TEST PASSED===============
+16-08-2026 17:46:15|INFO|test_dashboard.py:24|==========TEST ENDED===============
+16-08-2026 17:46:22|INFO|test_dashboard.py:27|=====TEST CASE 05 started======
+16-08-2026 17:46:22|INFO|DashBoardPage.py:49|*New User Creation Start*
+16-08-2026 17:46:22|INFO|DashBoardPage.py:52|*Logging Using Admin Credentials*
+16-08-2026 17:46:22|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:46:23|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:46:23|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:46:24|INFO|DashBoardPage.py:54|*Navigate to Admin Page
+16-08-2026 17:46:26|INFO|DashBoardPage.py:56|*Clicking ADD Button
+16-08-2026 17:46:26|INFO|DashBoardPage.py:45|*Clicking ADDBUTTON
+16-08-2026 17:46:27|INFO|DashBoardPage.py:58|*Create The New Users
+16-08-2026 17:46:27|INFO|SaveAdminPage.py:39|*Users Creating
+16-08-2026 17:46:29|INFO|SaveAdminPage.py:31|*Entering username:{username} and password:{password}
+16-08-2026 17:46:31|INFO|DashBoardPage.py:60|*New User as Created Successsfully: test_user_25631422
+16-08-2026 17:46:31|INFO|DashBoardPage.py:61|*Logout With ADMIN credentials
+16-08-2026 17:46:31|INFO|LoginPage.py:50|*Logging out
+16-08-2026 17:46:32|INFO|DashBoardPage.py:63|*Login With New Credentials
+16-08-2026 17:46:32|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:46:33|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:46:33|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:46:35|INFO|test_dashboard.py:30|validate the Dashboard URL
+16-08-2026 17:46:35|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:46:35|INFO|test_dashboard.py:32|==========TC 05 TEST PASSED===============
+16-08-2026 17:46:35|INFO|test_dashboard.py:33|==========TEST ENDED===============
+16-08-2026 17:46:41|INFO|test_leave.py:14|=====TESTCASE 09 started======
+16-08-2026 17:46:41|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:46:41|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:46:41|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:46:42|INFO|DashBoardPage.py:84|*clikcing Leave tab 
+16-08-2026 17:46:44|INFO|AssignLeavePage.py:40|*click assign leave
+16-08-2026 17:46:45|INFO|AssignLeavePage.py:44|*enter empolyee name
+16-08-2026 17:46:47|INFO|AssignLeavePage.py:49|*entering leave type
+16-08-2026 17:46:47|INFO|AssignLeavePage.py:54|*Choose From date
+16-08-2026 17:46:47|INFO|AssignLeavePage.py:61|*Choose To date
+16-08-2026 17:46:50|INFO|AssignLeavePage.py:36|*click assign button
+16-08-2026 17:46:50|INFO|AssignLeavePage.py:88|Verifying confirmation message
+16-08-2026 17:46:51|INFO|AssignLeavePage.py:83|*click ok in confirmation
+16-08-2026 17:46:51|INFO|ViewLeaveList.py:42|*Clicking the Leave list tab 
+16-08-2026 17:46:52|INFO|ViewLeaveList.py:49|*Choose From date
+16-08-2026 17:46:55|INFO|ViewLeaveList.py:58|*Choose To date
+16-08-2026 17:46:58|INFO|ViewLeaveList.py:79|*Displaying the Leave Status
+16-08-2026 17:46:58|INFO|ViewLeaveList.py:99|*entering leave type
+16-08-2026 17:46:58|INFO|ViewLeaveList.py:104|*enter empolyee name
+16-08-2026 17:46:59|INFO|ViewLeaveList.py:115|*Enter search button
+16-08-2026 17:46:59|INFO|ViewLeaveList.py:119|*verifying Leave is Displayed
+16-08-2026 17:47:00|INFO|test_leave.py:24|==========TEST CASE 09 TEST PASSED=========
+16-08-2026 17:47:00|INFO|test_leave.py:25|==========TEST ENDED===============
+16-08-2026 17:47:07|INFO|test_loginpage.py:15|*Launch The Browser And URL
+16-08-2026 17:47:07|INFO|test_loginpage.py:20|*Reading data row 2 from Excel
+16-08-2026 17:47:08|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:08|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:08|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:09|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:09|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:09|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:09|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:09|INFO|test_loginpage.py:20|*Reading data row 3 from Excel
+16-08-2026 17:47:10|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:10|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:10|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:10|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:11|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:11|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:11|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:11|INFO|test_loginpage.py:20|*Reading data row 4 from Excel
+16-08-2026 17:47:11|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:11|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:12|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:12|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:12|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:12|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:12|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:13|INFO|test_loginpage.py:20|*Reading data row 5 from Excel
+16-08-2026 17:47:13|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:13|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:13|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:14|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:14|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:14|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:14|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:14|INFO|test_loginpage.py:20|*Reading data row 6 from Excel
+16-08-2026 17:47:15|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:15|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:15|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:15|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:16|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:16|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:16|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:16|INFO|test_loginpage.py:20|*Reading data row 7 from Excel
+16-08-2026 17:47:16|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:16|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:17|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:17|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:17|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:17|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:17|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:17|INFO|test_loginpage.py:20|*Reading data row 8 from Excel
+16-08-2026 17:47:18|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:18|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:18|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:18|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:20|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:20|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:20|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:20|INFO|test_loginpage.py:20|*Reading data row 9 from Excel
+16-08-2026 17:47:21|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:21|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:21|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:21|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:22|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:22|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:22|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:22|INFO|test_loginpage.py:20|*Reading data row 10 from Excel
+16-08-2026 17:47:23|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:23|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:23|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:23|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:24|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:24|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:24|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:24|INFO|test_loginpage.py:20|*Reading data row 11 from Excel
+16-08-2026 17:47:24|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:24|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:24|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:25|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:25|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:25|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:25|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:25|INFO|test_loginpage.py:20|*Reading data row 12 from Excel
+16-08-2026 17:47:26|INFO|test_loginpage.py:27|*Entering the Username and Password
+16-08-2026 17:47:26|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:26|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:26|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:27|INFO|test_loginpage.py:30|*Checking The Validation
+16-08-2026 17:47:27|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:27|INFO|test_loginpage.py:36|*Validation Failed And Excel Updated as Failed
+16-08-2026 17:47:33|INFO|test_loginpage.py:41|==========TEST CASE 02  STARTED==================
+16-08-2026 17:47:33|INFO|test_loginpage.py:43|*Opening the URL 
+16-08-2026 17:47:33|INFO|test_loginpage.py:44|*Validate the Home Page URL 
+16-08-2026 17:47:33|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:33|INFO|test_loginpage.py:46|******** TEST CASE 02 PASSED ****************
+16-08-2026 17:47:33|INFO|test_loginpage.py:47|==========TEST ENDED==================
+16-08-2026 17:47:39|INFO|test_loginpage.py:51|==========TEST CASE 03  STARTED==================
+16-08-2026 17:47:39|INFO|test_loginpage.py:54|Validate the presence of Username and Password fields
+16-08-2026 17:47:39|INFO|test_loginpage.py:57|Validate the enabled status of Login Fields
+16-08-2026 17:47:39|INFO|test_loginpage.py:60|==========TEST CASE 03 PASSED==================
+16-08-2026 17:47:39|INFO|test_loginpage.py:61|==========TEST ENDED==================
+16-08-2026 17:47:45|INFO|test_loginpage.py:64|==========TEST CASE 07 STARTED==================
+16-08-2026 17:47:45|INFO|LoginPage.py:58|*clicking forget link
+16-08-2026 17:47:46|INFO|ResetPasswordPage.py:13|*Entering username for password reset: rajraj
+16-08-2026 17:47:46|INFO|ResetPasswordPage.py:17|*Clicking reset button
+16-08-2026 17:47:46|INFO|ResetPasswordPage.py:21|*Getting Confirmation Message
+16-08-2026 17:47:47|INFO|test_loginpage.py:74|==========TEST CASE 07 PASSED==================
+16-08-2026 17:47:47|INFO|test_loginpage.py:75|==========TEST ENDED==================
+16-08-2026 17:47:53|INFO|test_myinfo.py:12|==========TEST CASE 08  Started==========
+16-08-2026 17:47:53|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:47:54|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:47:54|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:47:55|INFO|MyInfoPage.py:16|*clicking myinfo button
+16-08-2026 17:47:56|INFO|MyInfoPage.py:20|*clicking myinfo tab
+16-08-2026 17:47:57|INFO|BasePage.py:82|Getting Page URL
+16-08-2026 17:47:57|INFO|test_myinfo.py:18|==========TEST CASE 08 PASSED===============
+16-08-2026 17:47:57|INFO|test_myinfo.py:19|==========TEST ENDED==================
+16-08-2026 17:48:03|INFO|test_viewadmin.py:15|==========TEST CASE 06  STARTED==========
+16-08-2026 17:48:03|INFO|LoginPage.py:33|*Entering the Username
+16-08-2026 17:48:03|INFO|LoginPage.py:37|*Entering the Password
+16-08-2026 17:48:03|INFO|LoginPage.py:41|*Click Login
+16-08-2026 17:48:04|INFO|DashBoardPage.py:70|*CLick admin Button
+16-08-2026 17:48:07|INFO|SaveAdminPage.py:39|*Users Creating
+16-08-2026 17:48:09|INFO|SaveAdminPage.py:31|*Entering username:{username} and password:{password}
+16-08-2026 17:48:12|INFO|DashBoardPage.py:70|*CLick admin Button
+16-08-2026 17:48:12|INFO|ViewAdminPage.py:27|*searching a user
+16-08-2026 17:48:18|INFO|ViewAdminPage.py:47|*verifying username as displayed
+16-08-2026 17:48:18|INFO|ViewAdminPage.py:40|*Getting Username:{username} 
+16-08-2026 17:48:19|INFO|test_viewadmin.py:27|==========TEST CASE 06 PASSED ===============
+16-08-2026 17:48:19|INFO|test_viewadmin.py:28|==========TEST ENDED===============
