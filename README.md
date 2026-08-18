@@ -171,7 +171,7 @@ The framework is designed using industry best practices:
 * Reduced Code Duplication
 * Faster Test Execution
 * Better Reporting & Debugging
-* Easy CI/CD Integration
+
 
 ---
 
